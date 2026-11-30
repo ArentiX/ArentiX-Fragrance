@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administración | ArentiX</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <div class="login-container" id="login-container">
+        <div class="login-box">
+            <h1>ARENTIX</h1>
+            <p>Panel de administración</p>
+
+            <form id="form-login">
+                <label>Correo electrónico</label>
+                <input type="email" id="correo" required
+                    value="s30928189@gmail.com">
+
+                <label>Contraseña</label>
+                <input type="password" id="contrasena"
+                    placeholder="Tu contraseña" required>
+
+                <button type="submit" id="btn-login">
+                    Iniciar sesión
+                </button>
+
+                <p id="mensaje-login"></p>
+            </form>
+        </div>
+    </div>
+
+    <main id="panel" class="panel oculto">
+
+        <header class="encabezado">
+            <div>
+                <h1>ARENTIX</h1>
+                <p>Administración de recomendaciones</p>
+            </div>
+
+            <button id="cerrar-sesion" class="btn-salir">
+                Cerrar sesión
+            </button>
+        </header>
+
+        <section class="estadisticas">
+            <div class="estadistica">
+                <span>Total de opiniones</span>
+                <strong id="total-opiniones">0</strong>
+            </div>
+
+            <div class="estadistica">
+                <span>Calificación promedio</span>
+                <strong id="promedio">0.0 ★</strong>
+            </div>
+        </section>
+
+        <section class="contenido">
+            <div class="titulo-lista">
+                <h2>Recomendaciones publicadas</h2>
+                <input type="search" id="buscar"
+                    placeholder="Buscar cliente...">
+            </div>
+
+            <div id="lista-admin" class="lista-admin">
+                Cargando opiniones...
+            </div>
+        </section>
+
+    </main>
+
+    <script type="module" src="admin.js"></script>
+
+</body>
+</html>
